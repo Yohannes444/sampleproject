@@ -1,0 +1,6 @@
+.env
+
+/.env.example
+
+./sample-frontend/node_modules
+
